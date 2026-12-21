@@ -1478,20 +1478,55 @@ dev = ["black", "build", "mypy", "pytest", "pytest-cov", "setuptools", "tox", "t
 
 [[package]]
 name = "pywatchman"
-version = "4.0.0"
+version = "4.0.1"
 description = "Watchman client for Python"
 optional = false
 python-versions = ">=3.8"
 groups = ["dev"]
 files = [
-    {file = "pywatchman-4.0.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:f4a1d2de2ace1282080686894969c8e4131dc979a71cb48eefed9ae0b840c77c"},
-    {file = "pywatchman-4.0.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:7d99f8def9009d8b41387bde993f8099189f530a405378acf469a4ba12ee49e1"},
-    {file = "pywatchman-4.0.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:aa63e2c73a75a49b183c9efc5e1e6c8e984a0258123be8c7b6b53a31c5039f38"},
-    {file = "pywatchman-4.0.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:b5d49394a989dd1954a738e0e9ebef4cac43ad74c0817c63c0ffce1fb5cd3e64"},
-    {file = "pywatchman-4.0.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:45866688d3372f68b9a60fd38cee657fb30906f1110aa266cb82d3b0afaa1b1c"},
-    {file = "pywatchman-4.0.0-cp38-cp38-macosx_11_0_arm64.whl", hash = "sha256:575c92a716f718ace5f61dd2727ae00b3a7c903746fbceeda3e5edb9d271ea42"},
-    {file = "pywatchman-4.0.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:09229f15ccf0fb5ed15592d41530ef69011866e3da4bf72785a965099519a33b"},
-    {file = "pywatchman-4.0.0.tar.gz", hash = "sha256:2dea10710160c6f6bcd220c49a27895234897cfdec62c5b1098f6a0ee4edd79a"},
+    {file = "pywatchman-4.0.1-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:c6fe1caf797cddd451d34e87e9a9b1c1f5a55c4c9dfb8eba0127660acd6b2d21"},
+    {file = "pywatchman-4.0.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f6c28691d4654aaf34e559a54d4bd6a30ec65edbff178d9eca437dec650d9ee2"},
+    {file = "pywatchman-4.0.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1130588b2fe84808d51b3f2dcf9180ede6e4b8f50221ca153676c6fc8d19cee5"},
+    {file = "pywatchman-4.0.1-cp310-cp310-musllinux_1_2_aarch64.whl", hash = "sha256:798c96f2e2c43e3b54f7bbee2a0d211b8965e40d802d65a3944f971c90f2333b"},
+    {file = "pywatchman-4.0.1-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:97549fb3253c2c68b1155fae0848426607cb6d591d4c7dfff221506de5024468"},
+    {file = "pywatchman-4.0.1-cp310-cp310-win_amd64.whl", hash = "sha256:86d32c86e47908afe4451340e61d38d242fa3c60ff022bcdc70122e9e6bb9ab0"},
+    {file = "pywatchman-4.0.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:0cc62e16b8eb9089c57f9f47b21f01dcc8b2ae512ce14e794f2907ee0927816e"},
+    {file = "pywatchman-4.0.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:92942b16ae3301c898e0ed52fdf403f5f2a3e13873a19cf37900e93cb907d757"},
+    {file = "pywatchman-4.0.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:08ac25da1004bd1e85f61150a49704ce2103656ca147638f72f574fd46ed1ef1"},
+    {file = "pywatchman-4.0.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:91018d0a45fbcfec59f91526b8ce4e17054cd8d2fef77eb8d3093e4e83373c94"},
+    {file = "pywatchman-4.0.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:fbc3e7f88298948e6586f2668892bea06dd6e0ee583f755b518af3980eba4d2e"},
+    {file = "pywatchman-4.0.1-cp311-cp311-win_amd64.whl", hash = "sha256:196f5186211b355c18ff0782723a7eb375289ba6b75e8b9f95794d0768150167"},
+    {file = "pywatchman-4.0.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:2e80ecb76c06fad2658b8bcc8755b3c4bd3d5c8d2273f906541246696f7464d5"},
+    {file = "pywatchman-4.0.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:6ba04ad7dc6b691bfcdfd1bb0d7cca5d7806ff89155234606b74a0111d1a97db"},
+    {file = "pywatchman-4.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:241ba1f319d7479ae42f012f414fae320f51c8b7bbffd9ff6ad67e31e73251f1"},
+    {file = "pywatchman-4.0.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:a90101db5108a2b68c9c02e5a248020397f03b5f5ebfe1c5a8c0319d4e94ecd2"},
+    {file = "pywatchman-4.0.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d25666fa558d27e0834338c68643e26f9f2885cc943301f3a11a9b206d02ceb9"},
+    {file = "pywatchman-4.0.1-cp312-cp312-win_amd64.whl", hash = "sha256:e6c99db4ae30ab70a5e4829b361703d2cacee6c5f549e7dbbb9d7c4d9120fc4c"},
+    {file = "pywatchman-4.0.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:36c3eb13a15abccb710292a74e2a64366310c3ab3b0e175d6580a8f9ff816894"},
+    {file = "pywatchman-4.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:bf346ff60febeeac7268a2aa1eb37674e93e565d0a211aa403ed7885f7909728"},
+    {file = "pywatchman-4.0.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9ade66e058c917b2f9a2c26d1f35eaf9ca87ca25978f868f14a5608e237fec42"},
+    {file = "pywatchman-4.0.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:4178f66125b19be9e45f008e338dada6e85a2bdda2d8bf0e86002b21c579b611"},
+    {file = "pywatchman-4.0.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:e9d42749f409fad4f591de212545f580be1ce397d62af0c1ba7a7400f7b0dc42"},
+    {file = "pywatchman-4.0.1-cp313-cp313-win_amd64.whl", hash = "sha256:bdf6ec6e07b61e32a28f3d6d5afd5cb73c678d14e20736b887d730f0dbd3e180"},
+    {file = "pywatchman-4.0.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:9686f0728a124b152f160a01d2e7fdb2dfaef4e522925d6e033d8276a83dd743"},
+    {file = "pywatchman-4.0.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a20c38b4e4b72cb984a0c925e0627324d703c90133e1a101f578e568f006e875"},
+    {file = "pywatchman-4.0.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8ec4fa258ef79cd9b76c9f9f4b884638c221c54e2fdc77e4f413854cb45e98d8"},
+    {file = "pywatchman-4.0.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:d0e9235deb8a00a6056a806b71084b39c8f59a35c41922d187bb90598cd05cff"},
+    {file = "pywatchman-4.0.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:d78372fa42987f94f5dd34eb78b9524f0ff4be2acdfbb850ac0cfc8a073e2339"},
+    {file = "pywatchman-4.0.1-cp314-cp314-win_amd64.whl", hash = "sha256:fed11b07eb6d9003e35460a6ad6cbeb6bbed331139d38fd5a72f8b5ea782ca1c"},
+    {file = "pywatchman-4.0.1-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:1a1b6bcf0daa22be0f3ec7922d00f94db34980f744a77972c120d1997d83ba7c"},
+    {file = "pywatchman-4.0.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:758c550b0cc41a58e0306e1a04de12821b084188c5af56727ea79064556945b7"},
+    {file = "pywatchman-4.0.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:afdbb8f7ca40a2efd9a96428f9e562cfbedf9651f8f8b8b8316eacc9c670fb05"},
+    {file = "pywatchman-4.0.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:66f90cafb949a1fdf34af91cc0c8845824703ab12ebb113c12669438ef424caa"},
+    {file = "pywatchman-4.0.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:d05bbd0fc3ecc181e1143a7aa7b730bb68b655c1dfc08e85a0b689cea53f2543"},
+    {file = "pywatchman-4.0.1-cp315-cp315-win_amd64.whl", hash = "sha256:40b57b5e71a9a1e3a005c31d03871244d83afb907e3eed586175ffaa22235cf4"},
+    {file = "pywatchman-4.0.1-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:68d2e0411c80f4beefc7741fd51c0228f05fe9394f171a30c0a3ca26d74620af"},
+    {file = "pywatchman-4.0.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a1857e00619a0139a95922cf7451ffd1878b687d65ee25254eadd237c40102d1"},
+    {file = "pywatchman-4.0.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:67a0e48391ce631fd03c45e229ce9f7a39f85dcb868dca715b9b6c4e70aae5a9"},
+    {file = "pywatchman-4.0.1-cp39-cp39-musllinux_1_2_aarch64.whl", hash = "sha256:09729a7e07285a556f9f88177e3c8d2be013309bea8589a530ceb6b616913c0b"},
+    {file = "pywatchman-4.0.1-cp39-cp39-musllinux_1_2_x86_64.whl", hash = "sha256:e793df62c9f3cd3d312abdb421d907824721e41653307ddf70442ddfc68b0d0e"},
+    {file = "pywatchman-4.0.1-cp39-cp39-win_amd64.whl", hash = "sha256:721c0e8fa0dfdf2b121b45b314b380542785abae8194b7bf9aa2c7fefeab5d50"},
+    {file = "pywatchman-4.0.1.tar.gz", hash = "sha256:f610b5b81c9af68863c595c71a88a3789057097f9fb88d64d404568e65a37bc3"},
 ]
 
 [[package]]
@@ -1882,4 +1917,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "cd8f98ec50a4859635e193cafb088b1ca9cf42355e0053171d95823ada73d620"
+content-hash = "07086ba7e1cb122b38f2c5ecb4ae8242b99a7809f5ff17a24a875fe0cbc6b875"
